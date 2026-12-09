@@ -2,3 +2,44 @@
 @media(max-width:900px){.nav{flex-wrap:wrap;gap:.65rem;padding:.7rem 0}.nav nav{width:100%;display:none;flex-wrap:wrap;padding:.5rem 0}.nav nav.open{display:flex}.menu{display:block;border:1px solid #c3d4ea;background:#fff;color:var(--navy);padding:.45rem .85rem;border-radius:8px;font:inherit}.desktop{display:none}.overview{grid-template-columns:1fr 1fr}.services{grid-column:1/-1}.work{flex-wrap:wrap}.insights{grid-template-columns:repeat(3,1fr)}.insights>div{grid-column:1/-1}}
 @media(max-width:580px){.hero{background:linear-gradient(0deg,#edf6ff 5%,#edf6ff 39%,transparent 82%),url('assets/team.webp') 76% top/auto 60% no-repeat,#edf6ff}.hero-inner{padding:155px 0 35px}.overview,.insights,.footer-grid{grid-template-columns:1fr}.office{max-height:200px}.work{align-items:flex-start;flex-direction:column}.insights img{height:145px}.top{font-size:.72rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.reviews {
+  margin: 2rem 0;
+  text-align: center;
+}
+.review-note {
+  margin: .45rem 0 1rem;
+  color: var(--muted);
+  font-size: .86rem;
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+.review-grid figure {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid #e0e9f5;
+  border-top: 3px solid var(--blue);
+  border-radius: 12px;
+  background: white;
+}
+.review-grid blockquote {
+  margin: 0 0 .75rem;
+}
+.review-grid figcaption,
+.footer-grid address {
+  font-size: .9rem;
+}
+.review-grid figcaption {
+  color: var(--muted);
+}
+.footer-grid address {
+  color: #cfddf2;
+  font-style: normal;
+}
+@media (max-width: 700px) {
+  .review-grid { grid-template-columns: 1fr; }
+}
