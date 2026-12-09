@@ -20,3 +20,32 @@ document.addEventListener('keydown', (event) => {
     menu.focus();
   }
 });
+
+const reviewGrid = document.querySelector('#review-cards');
+
+if (reviewGrid) {
+  const cards = Array.from(reviewGrid.children);
+  const dots = Array.from(document.querySelectorAll('[data-review-index]'));
+  const arrows = document.querySelectorAll('[data-review-step]');
+  const status = document.querySelector('.review-status');
+  let current = 0;
+
+  function showReview(index) {
+    current = (index + cards.length) % cards.length;
+    cards.forEach((card, position) => {
+      card.toggleAttribute('data-current', position === current);
+      card.style.order = (position - current + cards.length) % cards.length;
+      dots[position].setAttribute('aria-current', String(position === current));
+    });
+    status.textContent = 'Showing testimonial ' + (current + 1) + ' of ' + cards.length;
+  }
+
+  dots.forEach((dot, index) => dot.addEventListener('click', () => showReview(index)));
+  arrows.forEach((arrow) => {
+    arrow.addEventListener('click', () => showReview(current + Number(arrow.dataset.reviewStep)));
+    arrow.hidden = false;
+  });
+  document.querySelector('.review-dots').hidden = false;
+  reviewGrid.classList.add('is-carousel');
+  showReview(0);
+}
