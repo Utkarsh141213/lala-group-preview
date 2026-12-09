@@ -6,8 +6,8 @@
 <meta name="description" content="LALA Group provides business consultancy, strategic planning, and practical support for growing businesses.">
 <title>LALA GROUP</title>
 <link rel="icon" href="assets/lala-group-logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="style.css?v=testimonials">
+<script src="site.js?v=testimonials" defer></script>
 <style>
 .phone-links { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: .85rem; }
 .phone-links a { white-space: nowrap; }
@@ -19,7 +19,7 @@
 <header class="wrap nav" id="home">
 <a class="brand" href="#home"><img src="assets/lala-group-logo.svg" alt="" width="70" height="38"><span>LALA GROUP</span></a>
 <button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
-<nav id="navigation" aria-label="Main navigation"><a class="active" href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav>
+<nav id="navigation" aria-label="Main navigation"><a class="active" href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Testimonials</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav>
 <a class="button desktop" href="#contact">Get in Touch →</a>
 </header>
 <main>
@@ -32,7 +32,19 @@
 <div class="wrap">
 <section class="overview" id="about">
 <img class="office" src="assets/office.webp" alt="Modern glass office building" width="590" height="444">
-<div><p class="eyebrow">About LALA Group</p><h2>Building a Better Future Together</h2><p>We work with businesses to clarify priorities, make informed decisions and turn plans into practical steps for growth.</p><a class="button" href="#services">Explore Our Services →</a></div>
+<div class="about-copy">
+  <p class="eyebrow">About Us</p>
+  <h2>LALA GROUP</h2>
+  <p><strong>Connecting Talent. Creating Opportunities. Building Futures.</strong></p>
+  <p>At LALA GROUP, we believe that the right talent is the foundation of every successful organization. We are a dynamic and growth-oriented recruitment consultancy committed to bridging the gap between exceptional talent and leading organizations.</p>
+  <p>Our mission is to simplify the hiring process by connecting businesses with the right professionals while helping individuals discover meaningful career opportunities. We focus on understanding the unique requirements of every organization and delivering reliable, efficient and result-oriented recruitment solutions.</p>
+  <p>We serve diverse industries, including Information Technology, Banking &amp; Finance, Insurance, Marketing, Pharmaceuticals, Healthcare, Hospitality and Manpower Solutions.</p>
+  <p>With a commitment to professionalism, transparency, integrity and excellence, we strive to build long-term relationships with our clients and candidates. We believe recruitment is not just about filling vacancies; it is about finding the right people, creating opportunities and contributing to organizational growth.</p>
+  <p>At LALA GROUP, we don't just connect employers with candidates — we build relationships, empower careers and create possibilities for a stronger future.</p>
+  <p><strong>LALA GROUP – Your Talent. Our Commitment. Shared Success.</strong></p>
+</div>
+</section>
+<section class="overview" aria-label="Services">
 <div class="services" id="services"><h2>Our Services</h2><p>Comprehensive consultancy solutions</p><div class="grid">
 <div><b>◈</b><span><strong>Business Consultancy</strong><small>Clarify priorities and identify growth opportunities.</small></span></div>
 <div><b>◎</b><span><strong>Strategic Planning</strong><small>Set objectives and build a plan to reach them.</small></span></div>
@@ -41,13 +53,36 @@
 </div></div></section>
 <section id="work" class="work"><div><p class="eyebrow">Our Work</p><h2>From strategy to execution</h2></div><div><span>◎</span> Assess priorities</div><div><span>◈</span> Build a roadmap</div><div><span>↗</span> Track progress</div><a class="button light" href="#contact">Discuss Your Project →</a></section>
 <section id="reviews" class="reviews" aria-labelledby="reviews-heading">
-  <h2 id="reviews-heading">Client Reviews</h2>
-  <p class="review-note">Illustrative examples for this preview. Client testimonials will be added once approved.</p>
-  <div class="review-grid">
-    <figure><blockquote>“The team helped us narrow down our priorities and put together a growth plan we could actually follow.”</blockquote><figcaption>Sample review · Business consultancy</figcaption></figure>
-    <figure><blockquote>“The planning sessions helped everyone agree on what to tackle first and how to track progress.”</blockquote><figcaption>Sample review · Strategic planning</figcaption></figure>
-    <figure><blockquote>“The guidance was clear and practical, and we knew what to do next after each discussion.”</blockquote><figcaption>Sample review · Professional support</figcaption></figure>
+  <p class="eyebrow review-eyebrow">Testimonials</p>
+  <h2 id="reviews-heading">What Our Clients Say</h2>
+  <p class="review-note">Sample testimonials for this website preview</p>
+  <div class="review-carousel">
+    <button type="button" class="review-arrow" data-review-step="-1" aria-label="Previous testimonial" aria-controls="review-cards" hidden>←</button>
+    <div class="review-grid" id="review-cards">
+    <figure class="review-card">
+      <span class="review-quote" aria-hidden="true">“</span>
+      <blockquote>“LALA GROUP’s consultancy services helped us grow our business significantly. Highly recommended!”</blockquote>
+      <figcaption><span class="review-avatar" aria-hidden="true">AS</span><span><strong>Amit Sharma</strong><small>CEO, ABC Enterprises</small><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span></span></figcaption>
+    </figure>
+    <figure class="review-card">
+      <span class="review-quote" aria-hidden="true">“</span>
+      <blockquote>“Professional, reliable and result-oriented team. They truly care about their clients.”</blockquote>
+      <figcaption><span class="review-avatar" aria-hidden="true">PV</span><span><strong>Priya Verma</strong><small>Founder, XYZ Solutions</small><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span></span></figcaption>
+    </figure>
+    <figure class="review-card">
+      <span class="review-quote" aria-hidden="true">“</span>
+      <blockquote>“Excellent support and great guidance. A perfect consultancy partner!”</blockquote>
+      <figcaption><span class="review-avatar" aria-hidden="true">RM</span><span><strong>Rahul Mehta</strong><small>Director, PQR Group</small><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span></span></figcaption>
+    </figure>
+    </div>
+    <button type="button" class="review-arrow" data-review-step="1" aria-label="Next testimonial" aria-controls="review-cards" hidden>→</button>
   </div>
+  <div class="review-dots" aria-label="Choose testimonial" hidden>
+    <button type="button" data-review-index="0" aria-label="Show testimonial 1" aria-controls="review-cards"></button>
+    <button type="button" data-review-index="1" aria-label="Show testimonial 2" aria-controls="review-cards"></button>
+    <button type="button" data-review-index="2" aria-label="Show testimonial 3" aria-controls="review-cards"></button>
+  </div>
+  <p class="review-status" aria-live="polite"></p>
 </section>
 <section id="insights" class="insights"><div><p class="eyebrow">Resources</p><h2>Our Insights</h2><p>Practical ideas for business leaders and growing teams.</p></div>
 <article><img src="assets/desk.webp" alt="Laptop on an office desk" width="590" height="444"><h3>Planning for Business Growth</h3><details><summary>Read more</summary><p>Pick one growth objective, measure your starting point and list the constraints on time, resources and budget. Assign each action an owner and set a date to check progress.</p></details></article>
