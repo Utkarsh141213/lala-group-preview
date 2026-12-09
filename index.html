@@ -12,6 +12,22 @@
 .phone-links { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: .85rem; }
 .phone-links a { white-space: nowrap; }
 .brand img { flex: none; }
+
+.achievements { display: grid; grid-template-columns: 1.55fr repeat(3, minmax(0, 1fr)) auto; gap: .75rem; align-items: center; margin: 1.5rem 0; padding: 1rem 1.25rem; color: #fff; border-radius: 16px; background: linear-gradient(125deg, #061c40 12%, #092e67 74%, #0752b0); box-shadow: 0 5px 16px #08285525; }
+.achievement-intro { display: flex; align-items: center; gap: .7rem; }
+.achievement-intro h2 { font-size: 1.02rem; letter-spacing: 0; }
+.achievement-intro p { font-size: .8rem; margin-top: .25rem; }
+.achievement-stat { display: grid; justify-items: center; text-align: center; border-left: 1px solid #ffffff69; padding: .1rem .4rem; line-height: 1.25; }
+.achievement-stat strong { font-size: 1.35rem; }
+.achievement-stat span:last-child { font-size: .8rem; }
+.achievement-icon { color: #a9d4ff; font-size: 1.3rem; line-height: 1.15; }
+.achievement-icon.trophy { font-size: 2rem; }
+.achievements .button { justify-self: end; }
+@media (max-width: 740px) {
+  .achievements { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem .35rem; padding: .9rem .65rem; }
+  .achievement-intro, .achievements .button { grid-column: 1 / -1; justify-self: center; }
+  .achievement-stat:nth-child(2) { border-left: 0; }
+}
 </style>
 </head>
 <body>
@@ -51,6 +67,16 @@
 <div><b>♧</b><span><strong>Professional Support</strong><small>Get guidance as your team implements change.</small></span></div>
 <div><b>✦</b><span><strong>Innovation Solutions</strong><small>Develop and test ideas for your business.</small></span></div>
 </div></div></section>
+<section class="achievements" aria-labelledby="achievements-heading">
+  <div class="achievement-intro">
+    <span class="achievement-icon trophy" aria-hidden="true">🏆</span>
+    <div><h2 id="achievements-heading">Our Achievements</h2><p>Numbers That Build Trust</p></div>
+  </div>
+  <div class="achievement-stat"><span class="achievement-icon" aria-hidden="true">👥</span><strong>500+</strong><span>Happy Clients</span></div>
+  <div class="achievement-stat"><span class="achievement-icon" aria-hidden="true">💼</span><strong>1K+</strong><span>Projects Delivered</span></div>
+  <div class="achievement-stat"><span class="achievement-icon" aria-hidden="true">★</span><strong>98%</strong><span>Success Rate</span></div>
+  <a class="button light" href="#work">Our Work →</a>
+</section>
 <section id="work" class="work"><div><p class="eyebrow">Our Work</p><h2>From strategy to execution</h2></div><div><span>◎</span> Assess priorities</div><div><span>◈</span> Build a roadmap</div><div><span>↗</span> Track progress</div><a class="button light" href="#contact">Discuss Your Project →</a></section>
 <section id="reviews" class="reviews" aria-labelledby="reviews-heading">
   <p class="eyebrow review-eyebrow">Testimonials</p>
