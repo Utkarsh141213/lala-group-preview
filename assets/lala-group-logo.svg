@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 128">
+  <defs>
+    <linearGradient id="blue" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#072655"/><stop offset=".52" stop-color="#0861bf"/><stop offset="1" stop-color="#04152f"/>
+    </linearGradient>
+    <linearGradient id="silver" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f4f7fb"/><stop offset=".43" stop-color="#a2afbd"/><stop offset=".71" stop-color="#f1f4f7"/><stop offset="1" stop-color="#77889b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#blue)" stroke="#09274e" d="M44 10h51l-10 9v78h34l15 18H44l10-9V19Z"/>
+  <path fill="url(#silver)" stroke="#667789" stroke-width="2" d="M190 28c-14-13-32-16-46-13-27 5-47 28-47 54 0 29 23 49 52 49 19 0 36-6 51-17V57h-49l20 15h12v21c-9 6-20 9-31 9-21 0-36-14-36-34 0-19 15-37 37-39 8-1 16 1 23 4Z"/>
+  <g fill="#082851">
+    <circle cx="151" cy="72" r="5"/><circle cx="137" cy="76" r="4"/><circle cx="165" cy="76" r="4"/>
+    <path d="M143 95V85a8 8 0 0 1 16 0v10a43 43 0 0 1-16 0Zm-13-4v-5a7 7 0 0 1 11-5l-1 13Zm31 3V81a7 7 0 0 1 11 5v5Z"/>
+  </g>
+  <path fill="url(#blue)" stroke="#879bb5" stroke-width="1.5" d="M10 115C61 86 106 52 156 35c32-11 59-12 78 6-30-9-52-1-74 8C110 68 62 103 10 115Z"/>
+</svg>
